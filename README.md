@@ -6,7 +6,7 @@ MonaMini is a tiny Raspberry Pi computer with eight mechanical keys, a voice ass
 
 **WIP · Physically untested.** The CAD checks passed, but the first full build still needs fit, cooling and electronics tests.
 
-[![MonaMini V1 design render with a white shell, sky blue bezel and vented side cover](v1/preview.jpg)](v1/)
+[![MonaMini V1 concept render with a pink base, cream shell, pixel flower and vented side cover](v1/retro-pink.png)](v1/)
 
 The Raspberry Pi 5 sits behind a 4-inch square touchscreen. A removable vented cover hides the side ports, and a Pico 2 sits under the keyboard alongside the custom K1 board.
 

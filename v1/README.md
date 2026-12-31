@@ -4,7 +4,9 @@
 
 V1 puts the Raspberry Pi 5 behind a 4-inch square touchscreen. The keyboard base houses eight mechanical keys, a rotary dial and a Pico 2. A removable vented cover hides the side ports when they’re idle.
 
-![V1 design render with a white shell, sky blue bezel and vented port cover](preview.jpg)
+![V1 concept render with a pink base, cream shell, pixel flower and vented port cover](retro-pink.png)
+
+[View the original CAD preview](preview.jpg) for the model geometry. The pink image above is an AI-assisted concept render.
 
 ## Files
 
