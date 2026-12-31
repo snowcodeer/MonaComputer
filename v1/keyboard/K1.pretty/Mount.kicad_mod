@@ -1,0 +1,7 @@
+(footprint "Mount"(version 20240108)(generator "pcbnew")(layer "F.Cu")(attr through_hole)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.8 2.8)
+			(drill 2.8)
+			(layers "*.Cu" "*.Mask")
+		))

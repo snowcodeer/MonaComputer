@@ -2,7 +2,7 @@
 
 MonaMini is a tiny Raspberry Pi computer with eight mechanical keys, a voice assistant and stereo speakers. The case, keyboard and screen bezel are 3D printable.
 
-**[V1 · Work in progress (WIP)](v1/)** introduces a 4-inch square touchscreen and a removable vented cover for the side ports. For a build you can follow today, see [v0](v0/).
+**[V1 · Work in progress (WIP)](v1/)** introduces a 4-inch square touchscreen and a removable vented cover for the side ports. The V1 hardware files are **physically untested**. For a build you can follow today, see [v0](v0/).
 
 ![Mona in cream with a pink bezel and orange flower](<v0/outputs/Mona 3.5-inch retro case/Mona - Bloom CRT - oblong M3/Tilt/Screen centred/Classic Four/Preview/01 Classic Four Mona.png>)
 
@@ -12,7 +12,7 @@ Keep the enclosure, wiring and firmware from the same version together.
 
 | Version | Hardware | Start here |
 | --- | --- | --- |
-| [V1 · WIP](v1/) | Raspberry Pi 5, Pico 2 and 4-inch square touchscreen | [Design preview](v1/) |
+| [V1 · WIP](v1/) | Raspberry Pi 5, Pico 2 and 4-inch square touchscreen | [CAD, keyboard PCB and fit tests](v1/) |
 | [v0 · Classic Four](v0/) | Raspberry Pi 5, Pico 2 and 3.5-inch landscape LCD | [Build guide](v0/README.md#build-the-classic-four) · [Parts list](v0/outputs/Mona-BOM.xlsx) |
 
 ## Inside v0
