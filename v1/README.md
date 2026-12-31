@@ -1,4 +1,4 @@
-# MonaMini V1 · Work in progress (WIP)
+# Mona Computer V1 · Work in progress (WIP)
 
 > **Untested prototype.** The printed assembly, electronics, cooling and cable fit have yet to be verified on physical hardware. Check one set before ordering a batch.
 

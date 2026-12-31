@@ -1,12 +1,12 @@
-# MonaMini
+# Mona Computer
 
-MonaMini is a tiny Raspberry Pi computer with eight mechanical keys, a voice assistant and stereo speakers. The case, keyboard and screen bezel are 3D printable.
+Mona Computer is a tiny Raspberry Pi computer with eight mechanical keys, a voice assistant and stereo speakers. The case, keyboard and screen bezel are 3D printable.
 
 ## [V1 · Work in progress](v1/)
 
 **WIP · Physically untested.** The CAD checks passed, but the first full build still needs fit, cooling and electronics tests.
 
-[![MonaMini V1 Blender render with a pink base, cream shell, pixel flower and vented side cover](v1/retro-pink-cad.png)](v1/)
+[![Mona Computer V1 Blender render with a pink base, cream shell, pixel flower and vented side cover](v1/retro-pink-cad.png)](v1/)
 
 The Raspberry Pi 5 sits behind a 4-inch square touchscreen. A removable vented cover hides the side ports, and a Pico 2 sits under the keyboard alongside the custom K1 board.
 
